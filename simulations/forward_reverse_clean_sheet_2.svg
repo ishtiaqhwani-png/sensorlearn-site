@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 560" width="1360" height="1120" role="img">
+<title>Revised sheet 2: control circuit for forward and reverse starter</title>
+<style>
+
+.s{stroke:#1f1f1e;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.f{fill:#1f1f1e;stroke:none}
+.ts{font:12px Arial,Helvetica,sans-serif;fill:#5f5e5a}
+.th{font:600 14px Arial,Helvetica,sans-serif;fill:#1f1f1e}
+</style>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" class="s" stroke-width="1.5"/></marker></defs>
+<rect width="680" height="560" style="fill:#ffffff"/>
+<rect x="20" y="20" width="640" height="520" class="s" stroke-width="1"/>
+<line x1="20" y1="44" x2="660" y2="44" class="s" stroke-width="0.5"/>
+<line x1="100" y1="20" x2="100" y2="44" class="s" stroke-width="0.5"/>
+<line x1="180" y1="20" x2="180" y2="44" class="s" stroke-width="0.5"/>
+<line x1="260" y1="20" x2="260" y2="44" class="s" stroke-width="0.5"/>
+<line x1="340" y1="20" x2="340" y2="44" class="s" stroke-width="0.5"/>
+<line x1="420" y1="20" x2="420" y2="44" class="s" stroke-width="0.5"/>
+<line x1="500" y1="20" x2="500" y2="44" class="s" stroke-width="0.5"/>
+<line x1="580" y1="20" x2="580" y2="44" class="s" stroke-width="0.5"/>
+<text x="60" y="36" class="ts" text-anchor="middle">1</text>
+<text x="140" y="36" class="ts" text-anchor="middle">2</text>
+<text x="220" y="36" class="ts" text-anchor="middle">3</text>
+<text x="300" y="36" class="ts" text-anchor="middle">4</text>
+<text x="380" y="36" class="ts" text-anchor="middle">5</text>
+<text x="460" y="36" class="ts" text-anchor="middle">6</text>
+<text x="540" y="36" class="ts" text-anchor="middle">7</text>
+<text x="620" y="36" class="ts" text-anchor="middle">8</text>
+<rect x="440" y="498" width="220" height="42" class="s" stroke-width="1"/>
+<line x1="590" y1="498" x2="590" y2="540" class="s" stroke-width="0.5"/>
+<text x="450" y="516" class="th" text-anchor="start">Sensorlearn AB</text>
+<text x="450" y="532" class="ts" text-anchor="start">Fwd/rev: control</text>
+<text x="625" y="524" class="th" text-anchor="middle">Sheet 2/2</text>
+<text x="50" y="62" class="ts" text-anchor="start">L1 (after F1), from 1.2</text>
+<line x1="50" y1="70" x2="140" y2="70" class="s" stroke-width="1.5" marker-end="url(#arr)"/>
+<polyline points="140,70 140,110" class="s" stroke-width="1.5"/>
+<line x1="128" y1="142" x2="140" y2="142" class="s" stroke-width="1.5"/>
+<line x1="140" y1="110" x2="128" y2="142" class="s" stroke-width="1.5"/>
+<text x="130" y="130" class="th" text-anchor="end">F2</text>
+<text x="148" y="108" class="ts" text-anchor="start">95</text>
+<text x="148" y="148" class="ts" text-anchor="start">96</text>
+<polyline points="140,142 140,160" class="s" stroke-width="1.5"/>
+<line x1="128" y1="192" x2="140" y2="192" class="s" stroke-width="1.5"/>
+<line x1="140" y1="160" x2="128" y2="192" class="s" stroke-width="1.5"/>
+<line x1="133" y1="176" x2="110" y2="176" class="s" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="110" y1="166" x2="110" y2="186" class="s" stroke-width="3"/>
+<text x="104" y="180" class="th" text-anchor="end">S1</text>
+<polyline points="140,192 140,220 400,220" class="s" stroke-width="1.5"/>
+<circle cx="230" cy="220" r="3" class="f"/>
+<polyline points="230,220 230,255" class="s" stroke-width="1.5"/>
+<polyline points="230,245 290,245 290,255" class="s" stroke-width="1.5"/>
+<circle cx="230" cy="245" r="3" class="f"/>
+<line x1="230" y1="255" x2="218" y2="287" class="s" stroke-width="1.5"/>
+<line x1="223" y1="271" x2="200" y2="271" class="s" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="200" y1="261" x2="200" y2="281" class="s" stroke-width="3"/>
+<text x="194" y="275" class="th" text-anchor="end">S2</text>
+<line x1="290" y1="255" x2="278" y2="287" class="s" stroke-width="1.5"/>
+<text x="298" y="259" class="ts" text-anchor="start">13</text>
+<text x="298" y="291" class="ts" text-anchor="start">14</text>
+<text x="298" y="275" class="th" text-anchor="start">K1</text>
+<polyline points="230,287 230,340" class="s" stroke-width="1.5"/>
+<polyline points="290,287 290,315 230,315" class="s" stroke-width="1.5"/>
+<circle cx="230" cy="315" r="3" class="f"/>
+<line x1="218" y1="372" x2="230" y2="372" class="s" stroke-width="1.5"/>
+<line x1="230" y1="340" x2="218" y2="372" class="s" stroke-width="1.5"/>
+<text x="220" y="360" class="th" text-anchor="end">K2</text>
+<text x="238" y="336" class="ts" text-anchor="start">21</text>
+<text x="238" y="376" class="ts" text-anchor="start">22</text>
+<polyline points="230,372 230,405" class="s" stroke-width="1.5"/>
+<rect x="208" y="405" width="44" height="40" class="s" stroke-width="1.5"/>
+<text x="200" y="430" class="th" text-anchor="end">K1</text>
+<text x="258" y="418" class="ts" text-anchor="start">A1</text>
+<text x="258" y="442" class="ts" text-anchor="start">A2</text>
+<polyline points="230,445 230,510" class="s" stroke-width="1.5"/>
+<polyline points="400,220 400,255" class="s" stroke-width="1.5"/>
+<polyline points="400,245 460,245 460,255" class="s" stroke-width="1.5"/>
+<circle cx="400" cy="245" r="3" class="f"/>
+<line x1="400" y1="255" x2="388" y2="287" class="s" stroke-width="1.5"/>
+<line x1="393" y1="271" x2="370" y2="271" class="s" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="370" y1="261" x2="370" y2="281" class="s" stroke-width="3"/>
+<text x="364" y="275" class="th" text-anchor="end">S3</text>
+<line x1="460" y1="255" x2="448" y2="287" class="s" stroke-width="1.5"/>
+<text x="468" y="259" class="ts" text-anchor="start">13</text>
+<text x="468" y="291" class="ts" text-anchor="start">14</text>
+<text x="468" y="275" class="th" text-anchor="start">K2</text>
+<polyline points="400,287 400,340" class="s" stroke-width="1.5"/>
+<polyline points="460,287 460,315 400,315" class="s" stroke-width="1.5"/>
+<circle cx="400" cy="315" r="3" class="f"/>
+<line x1="388" y1="372" x2="400" y2="372" class="s" stroke-width="1.5"/>
+<line x1="400" y1="340" x2="388" y2="372" class="s" stroke-width="1.5"/>
+<text x="390" y="360" class="th" text-anchor="end">K1</text>
+<text x="408" y="336" class="ts" text-anchor="start">21</text>
+<text x="408" y="376" class="ts" text-anchor="start">22</text>
+<polyline points="400,372 400,405" class="s" stroke-width="1.5"/>
+<rect x="378" y="405" width="44" height="40" class="s" stroke-width="1.5"/>
+<text x="370" y="430" class="th" text-anchor="end">K2</text>
+<text x="428" y="418" class="ts" text-anchor="start">A1</text>
+<text x="428" y="442" class="ts" text-anchor="start">A2</text>
+<polyline points="400,445 400,510" class="s" stroke-width="1.5"/>
+<text x="40" y="502" class="ts" text-anchor="start">N from 1.3</text>
+<line x1="40" y1="510" x2="200" y2="510" class="s" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="200" y1="510" x2="420" y2="510" class="s" stroke-width="1.5"/>
+<circle cx="230" cy="510" r="3" class="f"/>
+<circle cx="400" cy="510" r="3" class="f"/>
+<text x="300" y="404" class="th" text-anchor="start">K1 contacts</text>
+<text x="300" y="420" class="ts" text-anchor="start">Main: 1.2</text>
+<text x="300" y="436" class="ts" text-anchor="start">13-14: 2.4</text>
+<text x="300" y="452" class="ts" text-anchor="start">21-22: 2.5</text>
+<text x="470" y="404" class="th" text-anchor="start">K2 contacts</text>
+<text x="470" y="420" class="ts" text-anchor="start">Main: 1.5</text>
+<text x="470" y="436" class="ts" text-anchor="start">13-14: 2.6</text>
+<text x="470" y="452" class="ts" text-anchor="start">21-22: 2.3</text>
+<rect x="520" y="64" width="132" height="156" class="s" stroke-width="1"/>
+<line x1="520" y1="88" x2="652" y2="88" class="s" stroke-width="0.5"/>
+<line x1="560" y1="64" x2="560" y2="220" class="s" stroke-width="0.5"/>
+<text x="530" y="80" class="th" text-anchor="start">Component list</text>
+<text x="530" y="105" class="ts" text-anchor="start">F2</text>
+<text x="568" y="105" class="ts" text-anchor="start">Overload</text>
+<text x="530" y="127" class="ts" text-anchor="start">S1</text>
+<text x="568" y="127" class="ts" text-anchor="start">Stop</text>
+<text x="530" y="149" class="ts" text-anchor="start">S2</text>
+<text x="568" y="149" class="ts" text-anchor="start">Forward</text>
+<text x="530" y="171" class="ts" text-anchor="start">S3</text>
+<text x="568" y="171" class="ts" text-anchor="start">Reverse</text>
+<text x="530" y="193" class="ts" text-anchor="start">K1</text>
+<text x="568" y="193" class="ts" text-anchor="start">Fwd coil</text>
+<text x="530" y="215" class="ts" text-anchor="start">K2</text>
+<text x="568" y="215" class="ts" text-anchor="start">Rev coil</text>
+<text x="305" y="118" class="ts" text-anchor="start">Verify control voltage,</text>
+<text x="305" y="135" class="ts" text-anchor="start">coil ratings and protection.</text>
+<text x="40" y="482" class="ts" text-anchor="start">References: sheet.column</text>
+</svg>
