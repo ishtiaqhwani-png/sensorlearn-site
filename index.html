@@ -5,8 +5,34 @@
   <title>Sensorlearn AB</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sensorlearn AB hjälper industrin med automation, felsökning, PLC-programmering och kalibrering av givare. Vi utbildar också tekniker och elever.">
   <link rel="stylesheet" href="styles.css">
-<style>.home-showcase{background:#edf4fa;border-radius:16px;padding:24px;margin-bottom:20px}.home-showcase h1{margin:0;color:#173653}.home-window{overflow:hidden;border-radius:12px;background:white}.home-track{display:flex;flex-direction:row-reverse;transform:translateX(0);transition:transform .65s ease}.home-slide{flex:0 0 100%;min-width:0;display:grid;grid-template-columns:1.15fr 1fr;align-items:center;box-sizing:border-box}.home-media{position:relative;display:block;background:#fff}.home-media img,.home-media video{display:block;width:100%;height:300px;object-fit:contain}.home-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#173653;color:white;border-radius:50%;padding:14px 19px}.home-copy{padding:24px}.home-copy h2 a{color:#173653;text-decoration:none}.home-link,.home-quick a{display:inline-block;background:#173653;color:white;padding:10px 16px;border-radius:8px;text-decoration:none}.home-controls{display:flex;gap:8px;align-items:center;justify-content:flex-end;margin:12px 0}.home-controls button{font:inherit;border:1px solid #b6c7d7;border-radius:8px;background:white;padding:7px 14px;cursor:pointer}.home-quick{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 32px}@media(max-width:700px){.home-slide{grid-template-columns:1fr}.home-media img,.home-media video{height:220px}.home-showcase{padding:14px}.home-copy{padding:16px}}@media(prefers-reduced-motion:reduce){.home-track{transition:none}}</style><style>.home-track{display:grid;transform:none;transition:none}.home-slide{grid-area:1/1;width:100%;animation:homeCycle 35s linear infinite;transform:translateX(-100%);visibility:hidden}.home-slide:nth-child(2){animation-delay:-30s}.home-slide:nth-child(3){animation-delay:-25s}.home-slide:nth-child(4){animation-delay:-20s}.home-slide:nth-child(5){animation-delay:-15s}.home-slide:nth-child(6){animation-delay:-10s}.home-slide:nth-child(7){animation-delay:-5s}#home-pause-css:checked~.home-window .home-slide{animation-play-state:paused}@keyframes homeCycle{0%,12.4285%{transform:translateX(0);visibility:visible}14.2857%{transform:translateX(100%);visibility:visible}14.2858%,98.1428%{transform:translateX(-100%);visibility:hidden}98.1429%{transform:translateX(-100%);visibility:visible}100%{transform:translateX(0);visibility:visible}}</style></head>
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:end;padding-top:44px;padding-bottom:28px}
+.hero h1{font-size:clamp(2.6rem,6vw,4.75rem);margin:0;line-height:1.02}
+.hero p{font-size:1.2rem;color:var(--mute);max-width:34em;margin:0 0 14px}
+.photo{position:relative}
+.photo img{display:block;width:100%;height:clamp(240px,40vw,500px);object-fit:cover;object-position:50% 40%}
+.label{position:absolute;left:max(4vw,18px);bottom:22px;background:var(--deep);color:#fff;border:0;border-left:6px solid var(--accent-on-deep);border-radius:6px;padding:10px 16px;max-width:min(440px,82%);text-decoration:none}
+.label b{font-family:var(--font-head);font-size:1.6rem;display:block;line-height:1.1}
+.proof{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px}
+.side{display:grid;gap:16px}
+.side .mcard .m{aspect-ratio:16/7}
+.edu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(20px,4vw,48px);align-items:start}
+.edu h2{margin:0 0 12px}
+.mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.mini a{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;text-decoration:none;display:flex;flex-direction:column;gap:4px}
+.mini a.pk{background:var(--deep);border-color:var(--deep);color:#fff}
+.mini .amount{font:700 1.9rem/1 var(--font-head);white-space:nowrap;margin-top:auto;padding-top:8px}
+.mini small{font-size:14px;opacity:.75}
+.hl{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.hl a{background:#fff;border:1px solid var(--line);border-radius:6px;padding:6px 12px;font-weight:600;font-size:15px;text-decoration:none}
+@media(max-width:900px){.edu,.proof{grid-template-columns:1fr}}
+@media(max-width:720px){.hero{grid-template-columns:1fr}}
+@media(max-width:560px){.mini{grid-template-columns:1fr}.label b{font-size:1.3rem}}
+@media(prefers-reduced-motion:reduce){.mcard video{display:none}}
+</style>
+</head>
 <body>
 
 <header class="site-header">
@@ -14,10 +40,10 @@
     <a href="index.html" class="logo">
       <img src="sensorlearn-logo.svg" alt="Sensorlearn AB">
     </a>
-    <nav>
-      <a href="tech.html">Teknik</a>
+    <nav aria-label="Huvudmeny">
+      <a href="tech.html">Tjänster</a>
       <a href="education.html">Utbildning</a>
-      <a href="ip.html">IP & Material</a>
+      <a href="ip.html">IP &amp; Material</a>
       <a href="collab.html">Samarbete</a>
       <a href="about.html">Om</a>
       <a href="contact.html">Kontakt</a>
@@ -25,28 +51,88 @@
   </div>
 </header>
 
-<main class="content"><section class="home-showcase"><h1>Från teori till praktik</h1><p>Utbildning · Automation · Industriell el</p><input type="checkbox" id="home-pause-css"><label for="home-pause-css">Pausa bildspelet</label><div class="home-window"><div class="home-track"><article class="home-slide"><a class="home-media" href="kurs1-elscheman.html"><img src="simulations/forward_reverse_clean_sheet_1.svg" alt="Elscheman och elkonstruktion"></a><div class="home-copy"><h2><a href="kurs1-elscheman.html">Elscheman och elkonstruktion</a></h2><p>Lär dig skapa industriella elscheman med QElectroTech.</p><a class="home-link" href="kurs1-elscheman.html">Se Kurs 1 →</a></div></article><article class="home-slide"><a class="home-media" href="kurs2-skapbyggnation.html"><img src="kurs2-apparatskap.png" alt="Praktisk skåpbyggnation"></a><div class="home-copy"><h2><a href="kurs2-skapbyggnation.html">Praktisk skåpbyggnation</a></h2><p>Från elschema till färdigt apparatskåp.</p><a class="home-link" href="kurs2-skapbyggnation.html">Se Kurs 2 →</a></div></article><article class="home-slide"><a class="home-media" href="demo-plc-pneumatik.html"><video src="sensorlearn_pneumatik_15sek.mp4" autoplay loop muted playsinline preload="metadata" aria-label="PLC-demonstration"></video><span class="home-play" aria-hidden="true">▶</span></a><div class="home-copy"><h2><a href="demo-plc-pneumatik.html">PLC och automation</a></h2><p>Pneumatisk sortering med PLC-styrning.</p><a class="home-link" href="demo-plc-pneumatik.html">Se videon →</a></div></article><article class="home-slide"><a class="home-media" href="kurs2-skapbyggnation.html#ritningar-3d"><img src="simulations/forward_reverse_clean_sheet_2.svg" alt="Interaktiva simuleringar"></a><div class="home-copy"><h2><a href="kurs2-skapbyggnation.html#ritningar-3d">Interaktiva simuleringar</a></h2><p>Utforska fram- och backstyrning i 2D och 3D.</p><a class="home-link" href="kurs2-skapbyggnation.html#ritningar-3d">Prova simuleringarna →</a></div></article><article class="home-slide"><a class="home-media" href="https://www.youtube.com/watch?v=KcnF-dJA5fM"><img src="https://i.ytimg.com/vi/KcnF-dJA5fM/hqdefault.jpg" alt="Robotteknik"><span class="home-play" aria-hidden="true">▶</span></a><div class="home-copy"><h2><a href="https://www.youtube.com/watch?v=KcnF-dJA5fM">Robotteknik</a></h2><p>Demonstration av industriell robotteknik.</p><a class="home-link" href="https://www.youtube.com/watch?v=KcnF-dJA5fM">Se videon →</a></div></article><article class="home-slide"><a class="home-media" href="https://www.youtube.com/watch?v=CPhA0xgjYb4"><img src="https://i.ytimg.com/vi/CPhA0xgjYb4/hqdefault.jpg" alt="Arduino och sensorteknik"><span class="home-play" aria-hidden="true">▶</span></a><div class="home-copy"><h2><a href="https://www.youtube.com/watch?v=CPhA0xgjYb4">Arduino och sensorteknik</a></h2><p>Grundläggande mätning och signalhantering.</p><a class="home-link" href="https://www.youtube.com/watch?v=CPhA0xgjYb4">Se videon →</a></div></article><article class="home-slide"><a class="home-media" href="https://www.youtube.com/watch?v=qnUKK2gbWVo"><img src="https://i.ytimg.com/vi/qnUKK2gbWVo/hqdefault.jpg" alt="Videodemonstration"><span class="home-play" aria-hidden="true">▶</span></a><div class="home-copy"><h2><a href="https://www.youtube.com/watch?v=qnUKK2gbWVo">Videodemonstration</a></h2><p>Se ytterligare en demonstration på YouTube.</p><a class="home-link" href="https://www.youtube.com/watch?v=qnUKK2gbWVo">Se videon →</a></div></article></div></div></section><div class="home-quick"><a href="education.html">Utbildningar</a><a href="tech.html">Teknik &amp; simulering</a><a href="collab.html">Konsulttjänster &amp; samarbete</a></div>
+<main class="page">
 
-  <h2>Om Sensorlearn AB</h2>
+  <section class="wrap hero">
+    <h1>Automation som fungerar</h1>
+    <div>
+      <p>Vi hjälper industrin med automation, felsökning, PLC-programmering och kalibrering av temperaturgivare. Vi utbildar också tekniker och elever.</p>
+      <div class="btn-row">
+        <a class="btn-primary" href="contact.html"><span class="go-dot"></span>Beskriv ert behov</a>
+        <a class="btn-ghost" href="tech.html">Våra tjänster</a>
+      </div>
+    </div>
+  </section>
 
-  <p>
-    Sensorlearn AB är ett svenskt teknikföretag som levererar strukturerad
-    utbildning och tekniskt konsultstöd inom automation, industriell el
-    och PLC-system.
-  </p>
+  <div class="photo">
+    <img src="kurs2-apparatskap.jpg" alt="Tekniker monterar kontaktorer i ett apparatskåp">
+    <a class="label" href="tech.html#felsokning"><b>Står maskinen still?</b>Vi felsöker styrsystem, PLC och industriell el.</a>
+  </div>
 
-  <p>
-    Vi arbetar nära utbildningsanordnare, organisationer och offentliga
-    aktörer med fokus på tydlighet, spårbarhet och långsiktig kvalitet.
-  </p>
+  <section class="band wrap">
+    <div class="sec-h"><h2><span class="mk">X1</span>Våra tjänster</h2><p>Tekniskt stöd och konsulttjänster inom automation, industriella styrsystem och PLC-miljöer.</p></div>
+    <div class="svc">
+      <a class="sv first" href="tech.html#felsokning"><svg aria-hidden="true"><use href="images/icons.svg#i-fel"/></svg><span class="code">-F1</span><h3>Felsökning</h3><p>Stopp eller störningar i maskiner och styrsystem? Vi hittar orsaken och åtgärdar felet.</p></a>
+      <a class="sv" href="tech.html#plc"><svg aria-hidden="true"><use href="images/icons.svg#i-plc"/></svg><span class="code">-K1</span><h3>PLC-programmering</h3><p>Nya program, ändringar och förbättringar i PLC-system från Siemens, Rockwell och Mitsubishi.</p></a>
+      <a class="sv" href="tech.html#automation"><svg aria-hidden="true"><use href="images/icons.svg#i-aut"/></svg><span class="code">-A1</span><h3>Automation och styrsystem</h3><p>Planering, uppbyggnad och förbättring av automationslösningar och styrsystem, även mindre styr- och mätlösningar med Arduino.</p></a>
+      <a class="sv" href="tech.html#kalibrering"><svg aria-hidden="true"><use href="images/icons.svg#i-kal"/></svg><span class="code">-B1</span><h3>Givare och kalibrering</h3><p>Kontroll och kalibrering av temperaturgivare, så att mätvärdena går att lita på.</p></a>
+      <a class="sv" href="tech.html#el"><svg aria-hidden="true"><use href="images/icons.svg#i-el"/></svg><span class="code">-M1</span><h3>Industriell el och motorstyrning</h3><p>Motorstyrning, apparatskåp och kopplingar utifrån elscheman.</p></a>
+      <a class="sv" href="tech.html#dokumentation"><svg aria-hidden="true"><use href="images/icons.svg#i-dok"/></svg><span class="code">-D1</span><h3>Teknisk dokumentation</h3><p>Elscheman och dokumentation som gör anläggningen lätt att förstå och underhålla.</p></a>
+    </div>
+  </section>
 
-  
+  <section class="wrap" style="padding-bottom:clamp(40px,5vw,72px)">
+    <div class="sec-h"><h2><span class="mk">X2</span>Så arbetar vi</h2><p>Tydliga roller, struktur och spårbarhet i varje uppdrag.</p></div>
+    <div class="steps">
+      <div class="st"><b>1</b><h3>Kontakt</h3><p>Ni beskriver problemet eller behovet.</p></div>
+      <div class="st"><b>2</b><h3>Genomgång</h3><p>Vi går igenom anläggningen, schemat och programmet.</p></div>
+      <div class="st"><b>3</b><h3>Åtgärd</h3><p>Felsökning, programmering, kalibrering eller ombyggnad.</p></div>
+      <div class="st"><b>4</b><h3>Dokumentation</h3><p>Ni får en tydlig redovisning av vad som gjorts.</p></div>
+    </div>
+  </section>
 
-  <!-- CTA -->
-  <section class="cta">
-    <h2>Vill du diskutera ett upplägg?</h2>
-    <p>Kontakta oss för dialog om behov, omfattning och genomförande.</p>
-    <a class="cta-button" href="contact.html">Kontakta Sensorlearn AB</a>
+  <section class="band wrap" style="padding-top:0">
+    <div class="sec-h"><h2><span class="mk">X3</span>Se vad vi kan</h2><p>Egna demonstrationer och simuleringar.</p></div>
+    <div class="proof">
+      <a class="mcard" href="demo-plc-pneumatik.html"><div class="m"><video src="sensorlearn_pneumatik_15sek.mp4" poster="sensorlearn_pneumatik_poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="PLC-demonstration: pneumatisk sortering"></video><span class="playmark" aria-hidden="true"></span></div><div class="t"><h3>PLC och pneumatisk sortering</h3><p>Givare, ventiler och PLC-styrning i samverkan.</p><span class="go">Se videon →</span></div></a>
+      <div class="side">
+        <a class="mcard" href="education.html#simuleringar"><div class="m"><img src="simulations/forward_reverse_clean_sheet_2.svg" alt="Styrkrets för fram- och backstyrning"></div><div class="t"><h3>Fram- och backstyrning</h3><p>Interaktiv simulering i 2D och 3D.</p></div></a>
+        <a class="mcard" href="education.html#videor"><div class="m yt"><img src="images/yt-robot.svg" alt=""><span class="playmark" aria-hidden="true"></span></div><div class="t"><h3>Fler videor</h3><p>Robotteknik, Arduino och sensorteknik.</p></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band yband">
+    <div class="wrap edu">
+      <div>
+        <h2><span class="mk">X4</span>Utbildning</h2>
+        <p>Vi delar också med oss av kunskapen. Lärarledda kurser i elscheman och praktisk skåpbyggnation, för tekniker, företag och elever.</p>
+        <a class="btn-ghost" href="education.html">Allt om utbildningarna</a>
+        <div class="hl"><a href="education.html#kurs1">Kursinnehåll</a><a href="education.html#simuleringar">Simuleringar</a><a href="education.html#videor">Videor</a><a href="education.html#intresse">Anmäl intresse</a></div>
+      </div>
+      <div>
+        <div class="mini">
+          <a href="education.html#kurs1"><small>Kurs 1 · 2 dagar · Teams</small><b>Elscheman och elkonstruktion</b><span class="amount">4 900 kr</span></a>
+          <a href="education.html#kurs2"><small>Kurs 2 · 3 dagar · Verkstad</small><b>Praktisk skåpbyggnation</b><span class="amount">9 900 kr</span></a>
+          <a class="pk" href="education.html#paket"><small>Paket · 5 dagar</small><b>Båda kurserna, spara 2 800 kr</b><span class="amount">12 000 kr</span></a>
+        </div>
+        <p style="font-size:15px;margin-top:12px">Priser inkl. moms. Kursdatum meddelas efter kontakt.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dband">
+    <div class="wrap contact-grid">
+      <div>
+        <h2>Berätta vad ni behöver hjälp med</h2>
+        <p>Sensorlearn AB är ett svenskt teknikföretag inom automation, industriell el och PLC-system. Vi arbetar med tydlighet, spårbarhet och långsiktig kvalitet.</p>
+        <a class="mail" href="mailto:info@sensorlearn.se">info@sensorlearn.se</a>
+      </div>
+      <div class="cside">
+        <div><h3><a href="collab.html">Samarbete</a></h3><p>För företag, organisationer och utbildningsanordnare som söker långsiktigt tekniskt stöd.</p></div>
+        <div><h3><a href="ip.html">Material &amp; IP</a></h3><p>Eget utbildningsmaterial som kan licensieras eller anpassas enligt avtal.</p></div>
+      </div>
+    </div>
   </section>
 
 </main>
