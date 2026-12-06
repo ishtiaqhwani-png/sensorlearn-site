@@ -2,28 +2,167 @@
 <html lang="sv">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Yrkesinriktade utbildningar i elritningar, IEC-elscheman och praktisk skåpbyggnation. Lärarledda kurser online och i verkstad hos Sensorlearn AB.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Våra utbildningar – Sensorlearn AB</title>
+<meta name="description" content="Lärarledda kurser i elscheman enligt IEC och praktisk skåpbyggnation hos Sensorlearn AB. Kursinnehåll, priser, simuleringar och videor.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
 <style>
-.education-page{max-width:1080px}.intro{max-width:760px}.eyebrow{font-size:.85rem;letter-spacing:.07em;text-transform:uppercase;color:#555}.lead{font-size:1.13rem;color:#333}.course-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:28px 0}.course-card{border:1px solid #ccc;border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:10px}.course-card h2{font-size:1.25rem;margin:0}.course-card p{margin:0}.course-card .price{font-size:1.35rem;font-weight:700}.course-card .action{margin-top:auto}.recommended{border:2px solid #111}.tag{display:inline-block;border:1px solid #999;border-radius:20px;padding:3px 10px;font-size:.78rem;align-self:flex-start}.small{font-size:.9rem;color:#555}.section{padding-top:20px;margin-top:35px;border-top:1px solid #ddd}.section h2{margin-top:16px}.detail{display:grid;grid-template-columns:1.4fr 1fr;gap:26px;align-items:center}.visual{padding:12px;border:1px solid #ddd;border-radius:10px}.visual svg{display:block;width:100%;height:auto}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:550px}th,td{padding:12px;border-bottom:1px solid #ddd;text-align:left}thead{background:#f5f5f5}.notice{border:1px solid #ddd;border-radius:10px;padding:22px;background:#fafafa}.interest-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.interest-grid label{display:flex;flex-direction:column;font-weight:600;gap:5px}.interest-grid input,.interest-grid select,.interest-grid textarea{font:inherit;border:1px solid #aaa;border-radius:5px;padding:10px;width:100%;background:#fff}.wide{grid-column:1/-1}.btn{display:inline-block;border:1px solid #111;background:#111;color:#fff;text-decoration:none;border-radius:5px;padding:11px 17px;font:inherit;cursor:pointer}.btn:hover{background:#333}.muted-link{color:#111}.course-card ul{padding-left:19px}.course-card li{margin-bottom:4px}@media(max-width:800px){.course-grid{grid-template-columns:1fr}.detail{grid-template-columns:1fr}}@media(max-width:560px){.interest-grid{grid-template-columns:1fr}.wide{grid-column:auto}}
-.education-page{max-width:1120px}.education-page .intro{max-width:900px;padding:40px 34px;border-radius:18px;background:linear-gradient(115deg,#f3f6f9 0%,#fff 72%);border:1px solid #e0e6ec}.education-page .intro h1{color:#172b4d}.course-card{background:#fff;border-color:#dbe2e9;box-shadow:0 6px 20px rgba(22,43,77,.05);border-radius:14px}.course-card.recommended{border-color:#315c91}.overview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.overview-tile{display:flex;flex-direction:column;gap:11px;padding:23px;border:1px solid #dce3eb;border-radius:14px;background:#f8fafc;text-decoration:none;color:#172b4d}.overview-tile:hover{border-color:#315c91;background:#eff5fb}.overview-tile>span:not(.tile-icon){font-size:.92rem}.tile-icon{font-size:28px;color:#315c91}.tile-link{font-weight:700;margin-top:auto;color:#245c9c}@media(max-width:800px){.overview-grid{grid-template-columns:1fr}.education-page .intro{padding:25px 20px}}
+.edu-top h1{font-size:clamp(2.6rem,5.5vw,4.2rem)}
+.jump{position:sticky;top:0;z-index:4}
+@media(min-width:721px){.jump{top:76px}}
+html{scroll-padding-top:150px}
+.detail{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.detail.rev{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
+.kick{font-weight:600;color:var(--mute);margin:0 0 6px}
+.detail h2{margin:0 0 12px}
+.ld{font-size:1.12rem;color:var(--mute);max-width:40em}
+.topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}
+.topic-b{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--yellow);padding:16px}
+.topic-b b{display:block;font-family:var(--font-head);font-size:1.25rem;line-height:1.15;margin-bottom:4px}
+.topic-b span{color:var(--mute);font-size:15.5px}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:18px 0;padding:18px 0;border-block:1px solid var(--line)}
+.facts dt{font-weight:600}
+.facts dd{margin:0;color:var(--mute)}
+.pricebox{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;background:var(--ink);color:#fff;padding:18px 20px;border-radius:4px}
+.pricebox .amount{font:700 2.4rem/1 var(--font-head);white-space:nowrap}
+.pricebox small{color:#c8ccc8}
+.pricebox .btn-row{margin-left:auto}
+.pricebox .btn-ghost{color:#fff}
+.figs{display:grid;gap:14px}
+.fig{margin:0;background:#fff;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.fig img{display:block;width:100%;height:auto}
+.fig.ph img{aspect-ratio:3/2;object-fit:cover}
+.fig figcaption{padding:10px 14px;font-weight:600;border-top:1px solid var(--line);background:var(--panel)}
+.fine{font-size:14.5px;color:var(--mute)}
+.pk-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,48px);align-items:center}
+.pk-grid h2{margin:0 0 12px}
+.pk-card{background:var(--ink);color:#fff;border-radius:4px;padding:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px}
+.pk-card .amount{font:700 3rem/1 var(--font-head);color:var(--yellow);white-space:nowrap}
+.pk-card ul{margin:6px 0 0;padding-left:18px;color:#c8ccc8}
+.pk-card .full{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;border-top:1px solid #3a3e40;padding-top:16px}
+.pk-card .btn-primary{border-color:var(--yellow)}
+.sims{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.simc .t .btn-row{margin-top:12px}
+.simc .btn-ghost{min-height:42px;font-size:15px}
+#simframe{margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+#simframe[hidden]{display:none}
+#simframe iframe{display:block;width:100%;height:min(1080px,85vh);border:0}
+#simframe .bar{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 14px;background:var(--panel);border-bottom:1px solid var(--line);font-weight:600}
+#simframe .bar button{font:600 15px var(--font-body);min-height:40px;padding:0 14px;border:2px solid var(--ink);border-radius:4px;background:#fff;cursor:pointer}
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.vids .big{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.vids .big .m{aspect-ratio:21/17;border-bottom:0;border-right:1px solid var(--line)}
+.vids .big .t{padding:24px;align-self:center}
+.vids .big h3{font-size:1.8rem}
+.soon{background:var(--panel);border:1px dashed var(--mute);border-radius:4px;padding:22px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.soon h2{margin:0;font-size:1.8rem}
+.soon p{margin:4px 0 0;color:var(--mute)}
+.formbox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(20px,4vw,48px);background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:clamp(20px,3vw,36px)}
+.formbox h2{margin:0 0 12px}
+.interest-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.interest-grid label{display:flex;flex-direction:column;font-weight:600;gap:5px}
+.interest-grid input,.interest-grid select,.interest-grid textarea{font:16px var(--font-body);border:1.5px solid #9aa0a0;border-radius:4px;padding:11px;width:100%;background:#fff;color:var(--ink)}
+.interest-grid input:focus,.interest-grid select:focus,.interest-grid textarea:focus{outline:3px solid var(--yellow);border-color:var(--ink)}
+.wide{grid-column:1/-1}
+.small{font-size:14.5px;color:var(--mute)}
+@media(max-width:900px){.detail,.detail.rev,.pk-grid,.formbox{grid-template-columns:1fr}.detail.rev .figs{order:2}.vids{grid-template-columns:repeat(2,minmax(0,1fr))}.vids .big{grid-template-columns:1fr}.vids .big .m{border-right:0;border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.topics,.sims,.vids,.interest-grid,.pk-card{grid-template-columns:1fr}.pricebox .btn-row{margin-left:0}}
 </style>
 </head>
 <body>
-<header class="site-header"><div class="header-inner"><a href="index.html" class="logo"><img src="sensorlearn-logo.svg" alt="Sensorlearn AB"></a><nav aria-label="Huvudmeny"><a href="tech.html">Teknik</a><a href="education.html" aria-current="page">Utbildning</a><a href="ip.html">IP &amp; Material</a><a href="collab.html">Samarbete</a><a href="about.html">Om</a><a href="contact.html">Kontakt</a></nav></div></header>
-<main class="content education-page">
-<div class="intro"><p class="eyebrow">Yrkesinriktade utbildningar</p><h1>Våra utbildningar</h1><p class="lead">Lär dig arbeta med elektriska scheman och praktisk skåpbyggnation. Välj en kurs eller kombinera båda i ett komplett utbildningspaket.</p><p>Kursdatum meddelas efter kontakt eller publiceras när de är fastställda.</p></div>
-<div class="course-grid" aria-label="Utbildningsalternativ">
-<article class="course-card"><p class="eyebrow">Kurs 1 · 2 dagar · Teams</p><h2>Elscheman och elkonstruktion enligt IEC-standarder</h2><p>Lär dig läsa, förstå och skapa elektriska scheman enligt relevanta IEC-standarder.</p><p class="price">4 900 kr</p><p class="small">inkl. moms · 3 920 kr exkl. moms</p><ul><li>IEC-symboler och ritningsstruktur</li><li>Huvudkretsar och styrkretsar</li><li>Digitala ritövningar</li></ul><div class="action"><a class="muted-link" href="kurs1-elscheman.html">Läs mer om kursen →</a> <a class="btn" href="#intresse" data-course="Kurs 1 – Elscheman och elkonstruktion">Anmäl intresse</a></div></article>
-<article class="course-card"><p class="eyebrow">Kurs 2 · 3 dagar · Verkstad</p><h2>Praktisk byggnation av apparat- och styrskåp</h2><p>Lär dig planera, montera och koppla apparat- och styrskåp utifrån elektriska scheman.</p><p class="price">9 900 kr</p><p class="small">inkl. moms · 7 920 kr exkl. moms</p><ul><li>DIN-skenor, kabelkanaler och plintar</li><li>Komponentmontage och ledningsdragning</li><li>Kontroll och funktionsprov</li></ul><div class="action"><a class="muted-link" href="kurs2-skapbyggnation.html">Läs mer om kursen →</a> <a class="btn" href="#intresse" data-course="Kurs 2 – Praktisk skåpbyggnation">Anmäl intresse</a></div></article>
-<article class="course-card recommended"><span class="tag">Rekommenderat paket</span><p class="eyebrow">5 dagar · Teams + verkstad</p><h2>Elscheman samt byggnation av apparat- och styrskåp</h2><p>Från IEC-anpassade elscheman till praktisk montering, koppling och kontroll av apparat- och styrskåp.</p><p class="price">12 000 kr</p><p class="small">inkl. moms · 9 600 kr exkl. moms</p><p><strong>Spara 2 800 kr</strong> jämfört med separat köp (14 800 kr inkl. moms).</p><div class="action"><a class="btn" href="#intresse" data-course="Komplett utbildningspaket">Anmäl intresse</a></div></article>
-</div>
-<section class="section overview-links" aria-label="Utforska utbildningarna"><p class="eyebrow">Fördjupa dig</p><h2>Utforska kurser och demonstrationer</h2><p>Välj en utbildning för att läsa mer om innehållet och se hur vi arbetar praktiskt.</p><div class="overview-grid"><a class="overview-tile" href="kurs1-elscheman.html"><span class="tile-icon" aria-hidden="true">▤</span><strong>Kurs 1 – Elscheman</strong><span>IEC-symboler, styrkretsar och digitala ritövningar</span><span class="tile-link">Se kursinnehåll →</span></a><a class="overview-tile" href="kurs2-skapbyggnation.html"><span class="tile-icon" aria-hidden="true">⚙</span><strong>Kurs 2 – Skåpbyggnation</strong><span>Praktiskt arbete och interaktiv motorstyrning</span><span class="tile-link">Se kursinnehåll och simulering →</span></a><a class="overview-tile" href="demo-plc-pneumatik.html"><span class="tile-icon" aria-hidden="true">▶</span><strong>PLC och pneumatik</strong><span>Se vår 15-sekunders sorteringsdemonstration</span><span class="tile-link">Se demonstrationen →</span></a></div><p class="small">Kursdetaljerna visas tills vidare på en gemensam detaljsida. Separata kurssidor skapas i nästa steg.</p></section>
-<section class="section"><h2>Kommande digitala utbildningar</h2><p>Vi planerar även digitala självstudiekurser, bland annat elritningar på svenska. Mer information publiceras när kurserna är färdiga.</p></section>
-<section class="section" id="intresse"><h2>Anmäl intresse</h2><p>Fyll i uppgifterna och välj <strong>Öppna e-post för intresseanmälan</strong>. Ditt e-postprogram öppnas med ett färdigt meddelande. <strong>Du behöver själv skicka e-postmeddelandet.</strong> Kursdatum meddelas efter kontakt eller när de fastställts.</p><form id="interest" class="interest-grid"><label>Namn *<input name="name" required autocomplete="name"></label><label>E-postadress *<input name="email" type="email" required autocomplete="email"></label><label>Telefonnummer (frivilligt)<input name="phone" type="tel" autocomplete="tel"></label><label>Företag eller organisation (frivilligt)<input name="organization" autocomplete="organization"></label><label class="wide">Val av kurs *<select name="course" id="course" required><option value="">Välj utbildning</option><option>Kurs 1 – Elscheman och elkonstruktion</option><option>Kurs 2 – Praktisk skåpbyggnation</option><option>Komplett utbildningspaket</option></select></label><label class="wide">Meddelande<textarea name="message" rows="4"></textarea></label><div class="wide"><button class="btn" type="submit">Öppna e-post för intresseanmälan</button><p class="small" id="formstatus" role="status"></p><p class="small">Om e-postprogrammet inte öppnas kan du skriva direkt till <a class="muted-link" href="mailto:info@sensorlearn.se">info@sensorlearn.se</a>.</p></div></form></section>
+<header class="site-header"><div class="header-inner"><a href="index.html" class="logo"><img src="sensorlearn-logo.svg" alt="Sensorlearn AB"></a><nav aria-label="Huvudmeny"><a href="tech.html">Tjänster</a><a href="education.html" aria-current="page">Utbildning</a><a href="ip.html">IP &amp; Material</a><a href="collab.html">Samarbete</a><a href="about.html">Om</a><a href="contact.html">Kontakt</a></nav></div></header>
+<main class="page">
+  <section class="wrap page-top edu-top">
+    <h1>Utbildning</h1>
+    <div>
+      <p>Lär dig arbeta med elektriska scheman och praktisk skåpbyggnation. Lärarledda kurser för elektriker, automationstekniker, underhållstekniker och yrkesstuderande. Välj en kurs eller kombinera båda.</p>
+      <div class="btn-row"><a class="btn-primary" href="#intresse"><span class="go-dot"></span>Anmäl intresse</a><a class="btn-ghost" href="#kurser">Se kurserna</a></div>
+    </div>
+  </section>
+  <nav class="jump" aria-label="På den här sidan"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:6px"><a href="#kurser">Kurser och priser</a><a href="#kurs1">Kurs 1</a><a href="#kurs2">Kurs 2</a><a href="#paket">Paket</a><a href="#simuleringar">Simuleringar</a><a href="#videor">Videor</a><a href="#intresse">Anmäl intresse</a></div></nav>
+
+  <section class="band wrap" id="kurser">
+    <div class="sec-h"><h2><span class="mk">X1</span>Kurser och priser</h2><p>Kursdatum meddelas efter kontakt eller publiceras när de är fastställda.</p></div>
+    <div class="ccards">
+      <div class="ccard"><div class="k">Kurs 1 · 2 dagar · Teams</div><h3>Elscheman och elkonstruktion enligt IEC-standarder</h3><div><div class="amount">4 900 kr</div><div class="ex">inkl. moms · 3 920 kr exkl. moms</div></div><ul><li>IEC-symboler och ritningsstruktur</li><li>Huvudkretsar och styrkretsar</li><li>Digitala ritövningar</li></ul><div class="act"><a class="btn-ghost" href="#kurs1">Kursinnehåll</a><a class="btn-primary" href="education.html?course=Kurs%201%20%E2%80%93%20Elscheman%20och%20elkonstruktion#intresse" data-course="Kurs 1 – Elscheman och elkonstruktion">Anmäl intresse</a></div></div>
+      <div class="ccard"><div class="k">Kurs 2 · 3 dagar · Verkstad</div><h3>Praktisk byggnation av apparat- och styrskåp</h3><div><div class="amount">9 900 kr</div><div class="ex">inkl. moms · 7 920 kr exkl. moms</div></div><ul><li>DIN-skenor, kabelkanaler och plintar</li><li>Komponentmontage och ledningsdragning</li><li>Kontroll och funktionsprov</li></ul><div class="act"><a class="btn-ghost" href="#kurs2">Kursinnehåll</a><a class="btn-primary" href="education.html?course=Kurs%202%20%E2%80%93%20Praktisk%20sk%C3%A5pbyggnation#intresse" data-course="Kurs 2 – Praktisk skåpbyggnation">Anmäl intresse</a></div></div>
+      <div class="ccard pk"><div class="k">Rekommenderat paket · 5 dagar · Teams + verkstad</div><h3>Elscheman samt byggnation av apparat- och styrskåp</h3><div><div class="amount">12 000 kr</div><div class="ex">inkl. moms · 9 600 kr exkl. moms</div></div><p>Spara 2 800 kr jämfört med separat köp (14 800 kr inkl. moms).</p><div class="act"><a class="btn-primary" href="education.html?course=Komplett%20utbildningspaket#intresse" data-course="Komplett utbildningspaket">Anmäl intresse</a></div></div>
+    </div>
+  </section>
+
+  <section class="band wrap" id="kurs1" style="border-top:1px solid var(--line)">
+    <div class="detail">
+      <div>
+        <p class="kick">Kurs 1 · 2 dagar · Lärarledd online via Microsoft Teams</p>
+        <h2>Elscheman och elkonstruktion enligt IEC-standarder</h2>
+        <p class="ld">Lär dig läsa, förstå och skapa grundläggande industriella elscheman med digitala ritverktyg och enligt relevanta IEC-standarder.</p>
+        <div class="topics"><div class="topic-b"><b>IEC-standarder och symboler</b><span>Elektriska scheman, relevant IEC-standardisering och symboler enligt IEC 60617.</span></div><div class="topic-b"><b>Ritningsstruktur</b><span>Komponentbeteckningar, ritningsstruktur och dokumentation.</span></div><div class="topic-b"><b>Styrkretsar och huvudkretsar</b><span>Start-/stoppfunktioner, reläer, kontaktorer, hållkretsar och motorstyrning.</span></div><div class="topic-b"><b>Digitala ritövningar</b><span>Skapa elscheman med digitala ritverktyg och genomför ett avslutande ritprojekt.</span></div></div>
+        <dl class="facts"><dt>Passar för</dt><dd>Elektriker, automationstekniker, underhållstekniker och yrkesstuderande med grundläggande elkunskaper.</dd><dt>Mål</dt><dd>Efter kursen ska du kunna läsa och skapa grundläggande industriella elscheman.</dd><dt>Ritverktyg</dt><dd>QElectroTech används i de digitala ritövningarna.</dd></dl>
+        <div class="pricebox"><div><span class="amount">4 900 kr</span><br><small>inkl. moms · 3 920 kr exkl. moms</small></div><div class="btn-row"><a class="btn-ghost" href="kurs1-elscheman.html">Hela kurssidan</a><a class="btn-primary" href="education.html?course=Kurs%201%20%E2%80%93%20Elscheman%20och%20elkonstruktion#intresse" data-course="Kurs 1 – Elscheman och elkonstruktion">Anmäl intresse</a></div></div>
+      </div>
+      <div class="figs">
+        <figure class="fig"><img src="simulations/forward_reverse_clean_sheet_1.svg" alt="Huvudkrets för fram- och backstyrning"><figcaption>Huvudkrets: ett exempel på vad du lär dig rita</figcaption></figure>
+        <figure class="fig"><img src="simulations/forward_reverse_clean_sheet_2.svg" alt="Styrkrets för fram- och backstyrning"><figcaption>Styrkrets med start, stopp och förregling</figcaption></figure>
+        <p class="fine">Pedagogiska exempel, inte verifierade kopplingsunderlag för installation.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band wrap" id="kurs2" style="border-top:1px solid var(--line)">
+    <div class="detail rev">
+      <div class="figs">
+        <figure class="fig ph"><img src="kurs2-apparatskap.jpg" alt="Montering av kontaktorer i ett apparatskåp"><figcaption>Praktisk komponentmontering i verkstad</figcaption></figure>
+        <a class="mcard" href="#simuleringar"><div class="m"><img src="simulations/forward_reverse_clean_sheet_2.svg" alt="Styrkrets för fram- och backstyrning"></div><div class="t"><h3>Prova motorstyrningen</h3><p>Interaktiv simulering i 2D och 3D av samma krets som du bygger.</p></div></a>
+      </div>
+      <div>
+        <p class="kick">Kurs 2 · 3 dagar · Lärarledd i verkstad</p>
+        <h2>Praktisk byggnation av apparat- och styrskåp</h2>
+        <p class="ld">Lär dig planera, montera och koppla apparat- och styrskåp utifrån elektriska scheman. Du arbetar praktiskt med komponentmontage, ledningsdragning, märkning och funktionskontroll under handledning.</p>
+        <div class="topics"><div class="topic-b"><b>Planering och säkerhet</b><span>Apparatskåp, säkerhet, verktyg, material och komponentplacering.</span></div><div class="topic-b"><b>Komponentmontage</b><span>DIN-skenor, kabelkanaler, plintar, reläer, kontaktorer och skyddskomponenter.</span></div><div class="topic-b"><b>Kabelberedning och inkoppling</b><span>Ändhylsor, ledningsdragning enligt elschema, märkning och dokumentation.</span></div><div class="topic-b"><b>Kontroll och slutprojekt</b><span>Felsökning, funktionsprov och ett praktiskt avslutande projekt.</span></div></div>
+        <dl class="facts"><dt>Passar för</dt><dd>Elektriker, automationstekniker och industripersonal med grundläggande elkunskaper.</dd><dt>Mål</dt><dd>Kunna planera, montera och koppla grundläggande styrkretsar i apparatskåp med handledning.</dd><dt>Bra att veta</dt><dd>Praktiska moment genomförs med handledning och enligt tillämpliga elsäkerhetsrutiner. Utbildningen är inte behörighetsgivande och innebär ingen formell certifiering.</dd></dl>
+        <div class="pricebox"><div><span class="amount">9 900 kr</span><br><small>inkl. moms · 7 920 kr exkl. moms</small></div><div class="btn-row"><a class="btn-ghost" href="kurs2-skapbyggnation.html">Hela kurssidan</a><a class="btn-primary" href="education.html?course=Kurs%202%20%E2%80%93%20Praktisk%20sk%C3%A5pbyggnation#intresse" data-course="Kurs 2 – Praktisk skåpbyggnation">Anmäl intresse</a></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band yband" id="paket">
+    <div class="wrap pk-grid">
+      <div><h2><span class="mk">X4</span>Komplett utbildningspaket</h2><p>Från IEC-anpassade elscheman till praktisk montering, koppling och kontroll av apparat- och styrskåp. Fem dagar som hänger ihop: du ritar schemat i Kurs 1 och bygger det i Kurs 2.</p></div>
+      <div class="pk-card">
+        <div><b>Kurs 1 · 2 dagar · Teams</b><ul><li>IEC-symboler och ritningsstruktur</li><li>Huvud- och styrkretsar</li><li>Digitala ritövningar</li></ul></div>
+        <div><b>Kurs 2 · 3 dagar · Verkstad</b><ul><li>Komponentmontage</li><li>Ledningsdragning och märkning</li><li>Kontroll och funktionsprov</li></ul></div>
+        <div class="full"><div><span class="amount">12 000 kr</span><br><small style="color:#c8ccc8">inkl. moms · 9 600 kr exkl. moms · spara 2 800 kr</small></div><a class="btn-primary" href="education.html?course=Komplett%20utbildningspaket#intresse" data-course="Komplett utbildningspaket">Anmäl intresse för paketet</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band wrap" id="simuleringar">
+    <div class="sec-h"><h2><span class="mk">X5</span>Interaktiva simuleringar</h2><p>Utforska hur två kontaktorer, start- och stoppknappar, hjälpkontakter och motorskydd samverkar vid fram- och backstyrning av en trefasmotor.</p></div>
+    <div class="sims">
+      <div class="mcard simc"><div class="m"><img src="simulations/forward_reverse_clean_sheet_1.svg" alt="Huvudkrets som används i 2D-simuleringen"></div><div class="t"><h3>Huvudkrets och styrkrets i 2D</h3><p>Kontaktorerna K1/K2, hjälpkontakter, motorskydd och en manöverpanel med signallampor och simulerat nödstopp.</p><div class="btn-row"><button class="btn-primary" type="button" data-sim="simulations/forward_reverse_motor_starter.html" data-name="2D-simulering: fram- och backstyrning">Prova här</button><a class="btn-ghost" href="simulations/forward_reverse_motor_starter.html" target="_blank" rel="noopener">Öppna i nytt fönster</a></div></div></div>
+      <div class="mcard simc"><div class="m cover"><img src="kurs2-apparatskap.jpg" alt="Apparatskåp som 3D-modellen bygger på"></div><div class="t"><h3>Interaktiv 3D-modell</h3><p>Vrid, zooma och manövrera motorstartaren. Simulerat nödstopp, elektrisk och mekanisk förregling.</p><div class="btn-row"><button class="btn-primary" type="button" data-sim="simulations/forward_reverse_starter_3d.html" data-name="3D-modell av motorstartaren">Prova här</button><a class="btn-ghost" href="simulations/forward_reverse_starter_3d.html" target="_blank" rel="noopener">Öppna i nytt fönster</a></div></div></div>
+    </div>
+    <div id="simframe" hidden><div class="bar"><span id="simname"></span><button type="button" id="simclose">Stäng</button></div><iframe id="simif" title="Interaktiv simulering" allowfullscreen></iframe></div>
+    <p class="fine" style="margin-top:14px">Simuleringarna är pedagogiska hjälpmedel och ersätter inte säkerhetsutrustning, elsäkerhetskontroller eller praktisk handledning. 3D-modellen kräver WebGL.</p>
+  </section>
+
+  <section class="band wrap" id="videor" style="border-top:1px solid var(--line)">
+    <div class="sec-h"><h2><span class="mk">X6</span>Videor och demonstrationer</h2><p>Se hur vi arbetar praktiskt med PLC, robotteknik och sensorer.</p></div>
+    <div class="vids">
+      <a class="mcard big" href="demo-plc-pneumatik.html"><div class="m"><video src="sensorlearn_pneumatik_15sek.mp4" poster="sensorlearn_pneumatik_poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="PLC-demonstration: pneumatisk sortering"></video></div><div class="t"><h3>PLC och pneumatisk sortering</h3><p>En 15 sekunders demonstration av en sorteringsanläggning med transportband, induktiv givare, riktningsventil och pneumatisk cylinder, styrd av en PLC.</p><span class="go">Se hela demonstrationen →</span></div></a>
+      <a class="mcard" href="https://www.youtube.com/watch?v=KcnF-dJA5fM"><div class="m yt"><img src="images/yt-robot.svg" alt=""><span class="playmark" aria-hidden="true"></span></div><div class="t"><h3>Robotteknik</h3><p>Demonstration av industriell robotteknik.</p><span class="go">Se på YouTube →</span></div></a>
+      <a class="mcard" href="https://www.youtube.com/watch?v=CPhA0xgjYb4"><div class="m yt"><img src="images/yt-arduino.svg" alt=""><span class="playmark" aria-hidden="true"></span></div><div class="t"><h3>Arduino och sensorteknik</h3><p>Grundläggande mätning och signalhantering.</p><span class="go">Se på YouTube →</span></div></a>
+      <a class="mcard" href="https://www.youtube.com/watch?v=qnUKK2gbWVo"><div class="m yt"><img src="images/yt-demo.svg" alt=""><span class="playmark" aria-hidden="true"></span></div><div class="t"><h3>Videodemonstration</h3><p>Ytterligare en demonstration på YouTube.</p><span class="go">Se på YouTube →</span></div></a>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="soon"><div><h2>Kommande digitala utbildningar</h2><p>Vi planerar även digitala självstudiekurser, bland annat elritningar på svenska. Mer information publiceras när kurserna är färdiga.</p></div><a class="btn-ghost" href="education.html?course=Kommande%20digitala%20kurser#intresse" data-course="Kommande digitala kurser">Meddela mig</a></div>
+  </section>
+
+  <section class="band wrap" id="intresse"><div class="formbox"><div><h2><span class="mk">X7</span>Anmäl intresse</h2><p>Fyll i uppgifterna och välj <strong>Öppna e-post för intresseanmälan</strong>. Ditt e-postprogram öppnas med ett färdigt meddelande. <strong>Du behöver själv skicka e-postmeddelandet.</strong> Kursdatum meddelas efter kontakt eller när de fastställts.</p></div><form id="interest" class="interest-grid"><label>Namn *<input name="name" required autocomplete="name"></label><label>E-postadress *<input name="email" type="email" required autocomplete="email"></label><label>Telefonnummer (frivilligt)<input name="phone" type="tel" autocomplete="tel"></label><label>Företag eller organisation (frivilligt)<input name="organization" autocomplete="organization"></label><label class="wide">Val av kurs *<select name="course" id="course" required><option value="">Välj utbildning</option><option>Kurs 1 – Elscheman och elkonstruktion</option><option>Kurs 2 – Praktisk skåpbyggnation</option><option>Komplett utbildningspaket</option><option>Kommande digitala kurser</option></select></label><label class="wide">Meddelande<textarea name="message" rows="4"></textarea></label><div class="wide"><button class="btn" type="submit">Öppna e-post för intresseanmälan</button><p class="small" id="formstatus" role="status"></p><p class="small">Om e-postprogrammet inte öppnas kan du skriva direkt till <a class="muted-link" href="mailto:info@sensorlearn.se">info@sensorlearn.se</a>.</p></div></form></div></section>
+
 
 </main>
 <footer class="site-footer"><div class="footer-inner"><strong>Sensorlearn AB · Org.nr 559394-8481</strong><a href="contact.html">Kontakt</a></div></footer>
@@ -31,5 +170,12 @@
 (function(){var selected=new URLSearchParams(window.location.search).get('course');var select=document.getElementById('course');if(selected&&select&&Array.from(select.options).some(function(o){return o.value===selected;})){select.value=selected;}})();
 document.querySelectorAll('[data-course]').forEach(function(a){a.addEventListener('click',function(){document.getElementById('course').value=a.dataset.course;});});
 document.getElementById('interest').addEventListener('submit',function(e){e.preventDefault();var f=e.currentTarget;var d=new FormData(f);var fields=[['Namn','name'],['E-postadress','email'],['Telefon','phone'],['Företag/organisation','organization'],['Kurs','course'],['Meddelande','message']];var body=fields.map(function(pair){return pair[0]+': '+(d.get(pair[1])||'');}).join('\n');var subject='Intresseanmälan – '+d.get('course');document.getElementById('formstatus').textContent='Ditt e-postprogram öppnas. Kontrollera och skicka meddelandet där för att slutföra intresseanmälan.';window.location.href='mailto:info@sensorlearn.se?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);});
+</script>
+<script>
+{
+const box=document.getElementById('simframe'),fr=document.getElementById('simif');
+document.querySelectorAll('[data-sim]').forEach(b=>b.addEventListener('click',()=>{fr.src=b.dataset.sim;document.getElementById('simname').textContent=b.dataset.name;box.hidden=false;box.scrollIntoView({behavior:'smooth',block:'start'});}));
+document.getElementById('simclose').addEventListener('click',()=>{box.hidden=true;fr.removeAttribute('src');});
+}
 </script>
 </body></html>
